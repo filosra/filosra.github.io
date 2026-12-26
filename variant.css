@@ -1,0 +1,146 @@
+/*
+Original design: A free xhtml/css website template by Panos Markopoulos.
+For more information, see http://www.telecom.tuc.gr/~pmarkopoulos
+*/
+
+
+
+*{margin:0;padding:0;}
+body{   background:#4a4a4a; color:#111;font:80% tahoma, verdana, sans-serif;}
+
+a{color:#444;text-decoration:none;}
+a:hover{text-decoration:underline;}
+a img{border:0;}
+h1{font-size:2.2em;letter-spacing:-1px;margin:0 0 0px; padding:0;}
+h2{font-size:1.6em;margin:0 0 12px; padding:0;}
+h3{font-size:1.3em;margin:0 0 10px; padding:0;}
+p, ul{line-height:1.5em;margin:0 0 18px;text-align:left;}
+ul {list-style:square; margin:0 0 15px 20px;}
+ol {margin:0 0 15px 20px;}
+li {margin-bottom: 10px;}
+hr {clear:both; visibility:hidden;}
+table {}
+
+#bighug{width:100%; height:100%; align:center;}
+
+#container{background:#fff; border-left:0px solid #0860a8;border-right:0px solid #0860a8;border-top:0px solid #0860a8;border-bottom:0px solid #739673; margin:0 auto; width:1100px; height:100%; padding:15px }
+
+#logo{background:#fff;   width: 100%;  padding:5px 0 0 0px; border-right:0px solid #000; border-left:0px solid #fff; border-top:0px solid #000; }
+#logo h1 a{width: 100%;  font-size: 100%; color:#555;padding:0px 0px 0px 0px; border-bottom:0px solid #4a4a4a;}
+#logo h2 a{width: 100%;  float:left; font-size: 100%; color:#4a4a4a;;padding:0px 0px 0px 0px; border-bottom:0px dashed #4a4a4a;}
+#logo h1 a:hover{text-decoration:none; color:#4a4a4a; border-bottom:0px solid #4a4a4a;  }
+#logo p {font-size:100%; font-weight: bold; color:#000;  padding:0px 0px 0px 0px;}
+#logo a:hover{text-decoration:none; border-bottom:1px dotted #4a4a4a; padding:0px 0px 0px 0px; }
+#logo p a{ font-weight: bold; color:#0860a8; padding:0px 0px 0px 0px;}
+
+#desc {width: 100%; font:110%  'Bookman Old Style', serif; background:#4a4a4a; url(images/bg3.png) bottom left repeat-y;  clear:both; color:#fff; /* height:200px; */ margin:0px 0px 0px 0px; padding:9px 0px 0px 0px; width: 95%;}
+#desc p {font-size:1em; line-height:1.3em; padding:0 0 0 0px; width:290px;}
+#desc l {font-size:1em; line-height:1.3em; padding:0 0 0 0px; width:690px;}
+#desc h2 {font-size:1.8em; color:#fff; padding:0px 0px 0px 10px;}
+#desc a {font-size:1.2em; border-color:#fff; color:#fff; text-decoration:none; padding:0px 0px 1px 0px;}
+#desc a:hover{text-decoration:none; color:#CC6633; padding:0px 0px 1px 0px;}
+#desc ul {font-weight: bold; list-style:none; margin:0px 0px 1px 0px; padding:0px 0px 1px 10px;}
+
+
+
+#desc2 {background:#4a4a4a; clear:both; color:#fff;  height:2px;  margin:0px 0px 0px 0px; padding:0px 0px 0px 0px; width: 100%;}
+#desc2 p {font-size:1em; line-height:1.3em; padding:0 0 0 0px; width:290px;}
+#desc2 l {font-size:1em; line-height:1.3em; padding:0 0 0 0px; width:690px;}
+#desc2 h2 {color:#fff; padding:10px 10px 0;}
+#desc2 a {border-color:#fff; color:#fff; text-decoration:none;}
+#desc2 a:hover{text-decoration:none; color:#a00}
+#desc2 ul li {list-style:none; margin:0 0 0px 0; padding:0;}
+
+
+#main{  font:110%; /*background:#F6F6F6  /*url('images/tuc50.png') no-repeat left top*/; float:left; padding:0% 2% 0% 2%; margin:0 0 0px 0px; width: 73%;height: 800px border-left:2px solid #0860a8;}
+#main p {font-size:1em; line-height:1.4em; padding:4px 0% 0px 2%;margin:0px 0 4px 0; width: 96%; text-align: justify}
+#main h3 {font-size:1.3em; line-height:1.4em; padding:10px 2% 0px 0%; margin:0px 0 0px 0; width: 96%;  border-bottom: 1px solid #ccc;}
+#main h4 {font-size:1.7em; line-height:1.4em; padding:5px 2% 10px 2%;margin:5px 0 0px 0; width: 96%;  /* text-transform:uppercase;*/}
+#main h2 {color:#4a4a4a; font-size:1.7em; line-height:1.4em; padding:5px 0% 0px 2%;margin:5px 0 0px 0; width: 98%; text-align: justify; border-bottom: 0px solid #4a4a4a;; }
+#main a:hover{text-decoration:none; border-bottom:1px dotted #4a4a4a; }
+#main h1 {font-size:1.7em; line-height:1.4em; padding:5px 0px 0px 2%;margin:5px 0 0px 0; width:96%; text-align: justify; border-bottom: 0px solid #ccc;}
+#main a {text-decoration:none; color:#0860a8; text-align: justify}
+#main ul li a{list-style:none; }
+
+#main5{font:110%; background:#4a4a4a;  no-repeat left top; float:left;padding:0; margin:0 0 0px 0px; width: 73.1%; height: 100px}
+#main5 p {font-size:1em; line-height:1.4em; padding:0px 10px 2px 2%;margin:0px 0 4px 0; width: 96%; text-align: justify}
+#main5 h3 {font-size:1.3em; line-height:1.4em; padding:20px 10px 0px 2%; margin:0px 0 0px 0; width: 96%;  border-bottom: 0px solid #ccc;}
+#main5 h4 {font-size:1.7em; line-height:1.4em; padding:5px 10px 10px 2%;margin:5px 0 0px 0; width: 96%;  /* text-transform:uppercase;*/}
+#main5 h2 {color:#4a4a4a; font-size:1.7em; line-height:1.4em; padding:5px 10px 10px 2%;margin:5px 0 0px 0; width: 96%; text-align: justify; border-bottom: 1px solid #ccc; }
+#main5 a:hover{text-decoration:none; color:#900; }
+#main5 h1 {font-size:1.7em; line-height:1.4em; padding:5px 0px 0px 2%;margin:5px 0 0px 0; width:96%; text-align: justify; border-bottom: 1px solid #ccc;}
+#main5 a {text-decoration:none; color:#0860a8; text-align: justify}
+
+
+
+#main3{  font:110%; /*background:#F6F6F6  /*url('images/tuc50.png') no-repeat left top*/; float:right; padding:0 0 0 2%; margin:0 0 0px 0px; width: 73%;height: 800px border-left:2px solid #0860a8;}
+#main3 p {font-size:1em; line-height:1.4em; padding:0px  0% 0px 0%;margin:0px 0 2% 0; width: 96%; text-align: justify}
+#main3 h3 {font-size:1.3em; line-height:1.4em; padding:4px 2% 0px 2%;margin:0px 0 0px 0; width: 96%;  /* text-transform:uppercase;*/}
+#main3 h4 {font-size:1.2em; line-height:1.4em; padding:0px 2% 10px 2%;margin:0px 0 0px 0; width: 96%; }
+#main3 h2 {color:#4a4a4a; font-size:1.7em; line-height:1.4em; padding:5px 0% 0px 0%;margin:5px 0 0px 0; width: 98%; text-align: justify; border-bottom: 0px solid #4a4a4a; }
+#main3 a:hover{text-decoration:none; border-bottom:1px dotted #4a4a4a; }
+#main3 a {text-decoration:none; color:#0860a8; text-align: justify}
+
+
+
+
+#sidebar{background:#fff; font:110%; float:left; width:220px; height:1000px; padding:0% 0% 0% 0%; margin:1% 0px 0px 0px; border-bottom: 0px solid #ccc;  border-right: 0px solid #ccc;  border-left: 0px solid #ccc; text-align:left; }
+#sidebar p {text-align:left; padding:0% 1% 0% 3%; margin:0;}
+#sidebar h2 {font-size:110%; padding:3% 0% 0 3%; margin:0 2% 2% 0; border-bottom: 0px solid #ccc;}
+#sidebar ul {padding:0% 1% 0% 0%; margin:0;}
+#sidebar ul li {list-style:none; padding:0% 1% 0% 3%;  text-align:left;}
+#sidebar ul lisidelink {list-style:none; padding:0% % 0% 0%;  text-align:left;}
+#sidebar a {text-decoration:none; width:97%; color:#0860a8; padding:0% 0% 0% 0%; }
+#sidebar a:hover{text-decoration:none; border-bottom:1px dotted #4a4a4a;A}
+
+
+#footer{width: 100%font:110%  'Bookman Old Style', serif;clear:both;background:#0860a8; color:#eee ;margin:10px 0 0;padding:15px;text-align:right;}
+#footer a{color:#eee;}
+#footer p{margin:0; font-size:0.9em; font-weight:700;}
+#footer a:hover{text-decoration:none; color:#900}
+
+#navitab{ background:#ffffff  no-repeat left top; float:left; padding:0 0 2px 28%; margin:0 0 0px 0px; width: 72%;}
+#navitab ul {margin:0 0 0px 0; padding:0;}
+#navitab ul li { display:block;float:left;margin:0px 0px 0px 0px; padding:0px 0% 0px 0px; width: 18%; border-right: 0px solid: #000; height:20px;}
+#navitab ul li a{ font-size:95%; background:#ffffff no-repeat top right; padding:0px 0 0px 0px; margin:0px 0% 0px 0%; color:#777; display:block; height:80%; text-align:center; text-decoration:none;text-transform:uppercase;   }
+#navitab ul li a:hover{background:#ffffff; /*url(images/corner.gif)  no-repeat top right */;border-left:0px solid #aaa;color:#000; border-radius:4px;}
+#navitab ul li a.current{background:#0860a8 /*url(images/corner.gif)  no-repeat top right */; padding:0px 4px 3px 4px; border-left:0px solid #555;color:#fff; border-radius:4px; border-style:none}
+
+
+ul#navitab2 {font-weight: normal; font-size:1.1em; margin:0;padding:0;}
+ul#navitab2 li{display:block;float:left;margin:0;padding:0;}
+ul#navitab2 li a{background:url(images/corner.gif) no-repeat top right #D6D6D6 ;  border-left:1px solid #e0e0e0;border-right:2px solid #fff;color:#D6D6D6;display:block;height:1.2em;padding:5px 16px 7px;text-align:center;text-decoration:none;text-transform:uppercase;white-space:nowrap;}
+ul#navitab2 li a:hover{background:#739673 url(images/corner.gif) no-repeat top right;border-left:1px solid #aaa;color:#eee;}
+ul#navitab2 li a.current{background:#900 url(images/corner.gif) no-repeat top right;border-left:1px solid #900;color:#eee;}
+
+
+#sidebar ul.sidelink {font:60%;margin:0 0% 2px 0%;width:100%; padding:0;}
+#sidebar ul.sidelink li{list-style:none; margin:0; padding:0;}
+#sidebar ul.sidelink li a{float:right; background:#0860a8; border-bottom:0px solid #ccc; border-left:0px solid #ccc;color:#eee; display:block; margin:1% 0% 0% 0%; padding:.5% 0% .5% 1.5%; text-align:left; text-decoration:none; font:180%; width:98%; border-radius:4px;}
+#sidebar ul.sidelink li a:hover{background:#7A977A ;border-bottom:0px solid #333;border-left:0px solid #333;color:#eee;text-decoration:none;border-radius:4px;}
+#sidebar ul.sidelink ul{font-size:0.9em;margin:0;padding:0;border-radius:4px;}
+#sidebar a.photo {background-color:#000000; padding:.5% 0% .5% 1.5%; width:3%border-radius:4px; }
+
+
+#next2main{font:110%; background:#ffffff; float:left; width:1%;margin:0px 0px 0px 0px; padding:0% 0% 0% 0%; border-bottom: 0px solid #ccc; text-align:left; }
+#next2main ul li {list-style:none; margin:0 0% 0% 0%; padding:0; text-align:left; height:10%;}
+#next2main ul {margin:0 0 0px 0; padding:0;}
+#next2main ul li a{ font-size:95%; background:#ffffff no-repeat top right; padding:0px 0 0px 0px; margin:0px 0% 0px 0%; color:#555;  text-decoration:none;text-transform:uppercase;   }
+#next2main ul li a:hover{background:#D6D6D6 /*url(images/corner.gif)  no-repeat top right */;border-left:0px solid #aaa;color:#000;}
+#next2main ul li a.current{background:#0860a8 /*url(images/corner.gif)  no-repeat top right */;border-left:0px solid #555;color:#fff;}
+
+#topright{  width: 100% font:110%; background:#fff; margin:0px 0 0; padding:0px; text-align:right;}
+#topright p {font-size:110%; color:#0860a8  padding:3% 0% 0 3%; margin:0 2% 2% 0; border-bottom: 0px solid #ccc;}
+#topright a { text-decoration:none; width:97%; color:#0860a8; padding:0% 0% 0% 0%; }
+#topright a:hover{text-decoration:none; border-bottom:1px dotted #4a4a4a;}
+
+
+
+.splitleft {padding:0;width:53%; float:left; height:10%; text-align: left }
+.splitright {margin-left:54%; width:44%; text-align: left}
+
+
+.timestamp {font-size:1.2em; color:#606060; margin:-12px 0 12px 0;}
+.right{text-align:right;}
+.block{background:#eee url(images/corner.gif) no-repeat top right;padding:15px;border-bottom:1px solid #ccc;border-left:1px solid #ccc;}
+.hide{display:none;}
