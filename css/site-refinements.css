@@ -387,13 +387,22 @@ body {background:#e8ebee;} #container {box-shadow:0 0 0 1px rgba(27,41,54,.09);}
 @media (max-width:760px) { #navitab a:not(.current) {color:#46545f;} }
 #main:focus {outline:none;}
 
-/* Academic profile links, just below the shared contact details. */
-#sidebar .sidebar-profiles {display:flex;flex-wrap:wrap;align-items:center;gap:4px 12px;margin:12px 3% 0;padding:9px 0 0;border-top:1px solid #d5dce1;font-size:13px;font-weight:500;line-height:1.45;}
-#sidebar .sidebar-profiles a {width:auto;white-space:nowrap;}
+/* A clearer contact block, keeping the original portrait and sidebar layout. */
+#sidebar h2 {margin-top:13px;margin-bottom:10px;}
+#sidebar .contact-details {display:grid;gap:10px;margin:0 3%;font-style:normal;font-size:13px;color:#30383e;}
+#sidebar .contact-details p {margin:0;padding:0;font:inherit;line-height:1.55;overflow-wrap:anywhere;}
+#sidebar .contact-details strong {font-weight:600;color:#303b44;}
+#sidebar .contact-email-address {display:block;overflow-wrap:anywhere;}
+#sidebar .contact-email-address img {width:auto;height:12px;vertical-align:-1px;}
+#sidebar .sidebar-profiles {display:grid;grid-template-columns:minmax(0,max-content) max-content;gap:5px 16px;justify-content:start;align-items:start;margin:12px 3% 0;padding:10px 0 0;border-top:1px solid #d5dce1;font-size:13px;font-weight:500;line-height:1.45;}
+#sidebar .sidebar-profiles a {width:auto;overflow-wrap:normal;}
 @media (min-width:761px) and (max-width:1000px) {
-  #sidebar .sidebar-profiles a:first-child {flex-basis:100%;}
+  #sidebar .sidebar-profiles {column-gap:9px;}
 }
 @media (max-width:760px) {
-  #sidebar .sidebar-profiles {grid-column:1 / -1;grid-row:5;margin:5px 0 0;padding:0;gap:2px 15px;}
+  #sidebar > img[alt="Aris Filos-Ratsikas"] {grid-column:1;grid-row:1;}
+  #sidebar .contact-details {grid-column:2;grid-row:1;margin:0;gap:7px;}
+  #sidebar .contact-details p {line-height:1.45;}
+  #sidebar .sidebar-profiles {grid-column:1 / -1;grid-row:2;margin:5px 0 0;padding:0;grid-template-columns:1fr 1fr;gap:0 15px;}
   #sidebar .sidebar-profiles a {display:inline-flex;align-items:center;min-height:44px;}
 }
