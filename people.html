@@ -1,12 +1,13 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
 
 <meta http-equiv="content-type" content="text/html; charset=utf-8" />
 <meta name="description" content="Aris Filos-Ratsikas" />
 <meta name="keywords" content="Aris Filos-Ratsikas" />
 <meta name="author" content="Aris Filos-Ratsikas" />
-<link rel="stylesheet" type="text/css" href="variant.css" media="screen,projection" title="Variant Portal" />
+<link rel="stylesheet" href="variant.css">
 
 
 <!--link rel="shortcut icon"   HREF="favicon.ico"--> 
@@ -32,16 +33,18 @@
     @media (max-width:420px){.wrap{margin:20px auto}}
   </style>
 
+<link rel="stylesheet" href="css/site-refinements.css">
 </head>
 
 <body>
+<a class="skip-link" href="#main">Skip to main content</a>
 <div id="container">
 <div id="logo">
 <h1><a href="index.html">Aris Filos-Ratsikas</a></h1>
 <!--<p>Associate Professor || <a href="https://www.imperial.ac.uk/computing/">Department of Computing, Imperial College London</a></p>-->
 <p>Associate Professor || <a href="https://www.imperial.ac.uk/computing/">Department of Computing, Imperial College London</a></p>
 </div>
-<div id="navitab">
+<div id="navitab" role="navigation" aria-label="Main navigation">
 <ul>
 <li><a href="index.html">About me</a></li>
 <li><a href="publications.html">Research</a></li>
@@ -51,15 +54,16 @@
 </ul>
 </div>
 <div class="desc2"><hr /></div>
-<div id="sidebar"><img style="border: 2px solid #4a4a4a;" src="aris-me.jpeg" alt="Aris Filos-Ratsikas" width="100%" height="40%" hspace="0" /> <!--<h2><center>Download full <a href="cv.pdf">CV</a></center></h2>-->
+<button type="button" class="mobile-contact-toggle" aria-controls="sidebar" aria-expanded="false">Contact information</button>
+<div id="sidebar" role="complementary" aria-label="Contact information"><img style="border: 2px solid #4a4a4a;" src="aris-me.jpeg" alt="Aris Filos-Ratsikas" width="100%" height="40%" hspace="0" /> <!--<h2><center>Download full <a href="cv.pdf">CV</a></center></h2>-->
 <h2>Contact Information</h2>
 <p>Department of Computing, Imperial College London</p>
 <p>Office: E359, ACE Extension Building</p>
 <p>Imperial College Road, London, UK, SW7 2AZ </p>
 <p>E-mail: Aris.Filos-Ratsikas<img title="Quack." src="at.jpg" alt="@" />imperial.ac.uk</p>
 </div>
-<div id="main">
-<h3> PhD Students</h3>
+<div id="main" role="main" tabindex="-1">
+<h3 aria-level="2"> PhD Students</h3>
  <section class="grid" id="phdStudents">
         <!-- Example entry: duplicate this block for each person -->
         <figure class="card">
@@ -72,7 +76,7 @@
           <figcaption class="caption">
             <span class="name"><a href="https://charalamposkokkalis.github.io/" target="_blank" rel="noopener noreferrer">Charalampos Kokkalis</a></span>
             <span class="role">University of Edinburgh</span>
-            <span class="topics">Auction Theory, Equilibrium Computation, Computational Complexity</span>
+            <span class="topics"><span class="topic-label">Auction Theory</span><span class="topic-separator">, </span><span class="topic-label">Equilibrium Computation</span><span class="topic-separator">, </span><span class="topic-label">Computational Complexity</span></span>
           </figcaption>
         </figure>
 
@@ -81,7 +85,7 @@
           <figcaption class="caption">
             <span class="name">Kat Molinet</span>
             <span class="role">University of Edinburgh</span>
-            <span class="topics">Blockchain Economics, Stablecoin Design</span>
+            <span class="topics"><span class="topic-label">Blockchain Economics</span><span class="topic-separator">, </span><span class="topic-label">Stablecoin Design</span></span>
           </figcaption>
         </figure>
 
@@ -94,7 +98,7 @@
           <figcaption class="caption">
             <span class="name"><a href="https://jakubdargaj.github.io/" target="_blank" rel="noopener noreferrer">Jakub Dargaj</a></span>
             <span class="role">University of Edinburgh</span>
-            <span class="topics">Algorithmic Contract Design, Computational Social Choice</span>
+            <span class="topics"><span class="topic-label">Algorithmic Contract Design</span><span class="topic-separator">, </span><span class="topic-label">Computational Social Choice</span></span>
           </figcaption>
         </figure>
 
@@ -105,14 +109,14 @@
           <figcaption class="caption">
             <span class="name">Georgios Kalantzis</span>
             <span class="role">University of Edinburgh</span>
-            <span class="topics">Distortion, Predictions, Fair Division</span>
+            <span class="topics"><span class="topic-label">Distortion</span><span class="topic-separator">, </span><span class="topic-label">Predictions</span><span class="topic-separator">, </span><span class="topic-label">Fair Division</span></span>
           </figcaption>
         </figure>
 
         <!-- Add more people here -->
       </section>
 
-<h3> Postdocs</h3>
+<h3 aria-level="2"> Postdocs</h3>
 <section class="grid" id="postdocs">
         <!-- Example entry: duplicate this block for each person -->
         <figure class="card">
@@ -125,7 +129,7 @@
           <figcaption class="caption">
             <span class="name"><a href="https://www.latifian.me/" target="_blank" rel="noopener noreferrer">Mohamad Latifian</a></span>
             <span class="role">University of Edinburgh</span>
-            <span class="topics">Computational Social Choice, Fair Division, Algorithmic Game Theory</span>
+            <span class="topics"><span class="topic-label">Computational Social Choice</span><span class="topic-separator">, </span><span class="topic-label">Fair Division</span><span class="topic-separator">, </span><span class="topic-label">Algorithmic Game Theory</span></span>
           </figcaption>
         </figure>
 <figure>
@@ -136,7 +140,7 @@
 </figure>
 </section>
 
-<h3> Former Members</h3>
+<h3 aria-level="2"> Former Members</h3>
 <section class="grid" id="formerMembers">
         <!-- Example entry: duplicate this block for each person -->
         <figure class="card">
@@ -164,6 +168,9 @@
 
 <div class="desc2"><hr /></div>
 </div>
+<script>
+(function(){var b=document.querySelector('.mobile-contact-toggle');if(!b)return;b.addEventListener('click',function(){b.setAttribute('aria-expanded',String(b.getAttribute('aria-expanded')!=='true'));});})();
+</script>
 </body>
 
 </html>

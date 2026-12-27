@@ -1,12 +1,13 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
 
 <meta http-equiv="content-type" content="text/html; charset=utf-8" />
 <meta name="description" content="Aris Filos-Ratsikas" />
 <meta name="keywords" content="Aris Filos-Ratsikas" />
 <meta name="author" content="Aris Filos-Ratsikas" />
-<link rel="stylesheet" type="text/css" href="variant.css" media="screen,projection" title="Variant Portal" />
+<link rel="stylesheet" href="variant.css">
 
 
 <!--link rel="shortcut icon"   HREF="favicon.ico"--> 
@@ -39,16 +40,18 @@ display: none;
 }
 .collapsible:focus-visible { outline: 2px solid #0860a8; outline-offset: 2px; }
 </style>
+<link rel="stylesheet" href="css/site-refinements.css">
 </head>
 
 <body>
+<a class="skip-link" href="#main">Skip to main content</a>
 <div id="container">
 <div id="logo">
 <h1><a href="index.html">Aris Filos-Ratsikas</a></h1>
 <!--<p>Associate Professor || <a href="https://www.imperial.ac.uk/computing/">Department of Computing, Imperial College London</a></p>-->
 <p>Associate Professor || <a href="https://www.imperial.ac.uk/computing/">Department of Computing, Imperial College London</a></p>
 </div>
-<div id="navitab">
+<div id="navitab" role="navigation" aria-label="Main navigation">
 <ul>
 <li><a href="index.html">About me</a></li>
 <li><a href="publications.html">Research</a></li>
@@ -58,40 +61,41 @@ display: none;
 </ul>
 </div>
 <div class="desc2"><hr /></div>
-<div id="sidebar"><img style="border: 2px solid #4a4a4a;" src="aris-me.jpeg" alt="Aris Filos-Ratsikas" width="100%" height="40%" hspace="0" /> <!--<h2><center>Download full <a href="cv.pdf">CV</a></center></h2>-->
+<button type="button" class="mobile-contact-toggle" aria-controls="sidebar" aria-expanded="false">Contact information</button>
+<div id="sidebar" role="complementary" aria-label="Contact information"><img style="border: 2px solid #4a4a4a;" src="aris-me.jpeg" alt="Aris Filos-Ratsikas" width="100%" height="40%" hspace="0" /> <!--<h2><center>Download full <a href="cv.pdf">CV</a></center></h2>-->
 <h2>Contact Information</h2>
 <p>Department of Computing, Imperial College London</p>
 <p>Office: E359, ACE Extension Building</p>
 <p>Imperial College Road, London, UK, SW7 2AZ </p>
 <p>E-mail: Aris.Filos-Ratsikas<img title="Quack." src="at.jpg" alt="@" />imperial.ac.uk</p>
 </div>
-<div id="main">
-<h3>Conference Organisation</h3>
+<div id="main" role="main" tabindex="-1">
+<h3 aria-level="2">Conference Organisation</h3>
 <ol>
-<li><a href="https://marble.eai-conferences.org/2027/organizing-committee/">International Conference on Mathematical Research for Blockchain Economy (MARBLE)</a><br/><strong>General Co-Chair</strong>, 2027 (upcoming).</li>
-<li><a href="https://wine2024.org/">The 20th Conference on Web and Internet Economics (WINE)</a><br /><strong>General Chair and Organiser</strong>, Edinburgh, UK, December 2024.</li>
-<li><a href="https://www.royalholloway.ac.uk/research-and-education/subjects/computer-science/sagt-2023/">The 16th International Symposium on Algorithmic Game Theory</a><br /><strong>Organiser</strong>, Egham, UK, September 2023.</li>
+<li><span class="entry-title"><a href="https://marble.eai-conferences.org/2027/organizing-committee/">International Conference on Mathematical Research for Blockchain Economy (MARBLE)</a></span><br/><strong>General Co-Chair</strong>, 2027 (upcoming).</li>
+<li><span class="entry-title"><a href="https://wine2024.org/">The 20th Conference on Web and Internet Economics (WINE)</a></span><br /><strong>General Chair and Organiser</strong>, Edinburgh, UK, December 2024.</li>
+<li><span class="entry-title"><a href="https://www.royalholloway.ac.uk/research-and-education/subjects/computer-science/sagt-2023/">The 16th International Symposium on Algorithmic Game Theory</a></span><br /><strong>Organiser</strong>, Egham, UK, September 2023.</li>
 </ol>
 <h3 class="collapsible" style="cursor:pointer" role="button" tabindex="0" aria-expanded="false" aria-controls="seminars-workshops">Seminar and Workshop Organisation</h3>
 <div id="seminars-workshops" class="content">
 <ol>
-<li><a href="https://jecco2026.gitlab.io/">2nd UK Workshop for Junior Researchers in Economics and Computation</a>.<br/>Oxford, UK, July 2026.</li>
-<li><a href="https://sites.google.com/view/fairacac25/">Workshop on Fair Resource Allocation: Concepts, Algorithms and Complexity (FaiRACAC)</a>.<br/>co-located with ICALP 2025, Aarhus, Denmark, July 2025.</li>
-<li><a href="https://jecco2025.gitlab.io/index.html">1st UK Workshop for Junior Researchers in Economics and Computation</a>.<br/>Edinburgh, UK, June 2025.</li>
-<li><a href="https://wine2024.org/#agt-blockchains-workshop">AGT@Blockchains Workshop</a>.<br/>co-located with WINE 2024, Edinburgh, UK, December 2024.</li>
-<li><a href="https://sites.google.com/view/fairdivisionworkshop2024/home">2nd IJCAI Workshop on Computational Fair Division</a>.<br/>co-located with IJCAI 2024, Jeju, South Korea, August 2024.</li>
-<li><a href="https://ai-ads.github.io/web2024/">AI Driven Online Advertising: Market Design, Generative AI, and Ethics</a>.<br/>co-located with The Web Conference 2024, Singapore, May 2024.</li>
-<li><a href="https://sites.google.com/view/ec-at-ec/home">Equilibrium Computation @EC</a>.<br/>co-located with EC 2023, London, UK, July 2023.</li>
-<li><a href="https://ecuk.doc.ic.ac.uk/">Frontiers in Economics and Computation - UK Seminar Series</a><br />Virtual Seminar, 2022.</li>
-<li><a href="https://sites.google.com/view/total-search-workshop/">Workshop on Recent Advances on Total Search Problems</a><br /> co-located with ICALP 2022, Paris, France, July 2022.</li>
-<li><a href="https://sites.google.com/view/fairacac">Workshop on Fair Resource Allocation: Concepts, Algorithms and Complexity</a><br />co-located with EC 2021, Virtual Workshop, July 2021.</li>
-<li><a href="https://sites.google.com/view/diet-workshop/home">Workshop on the Distortion and Information-Efficiency Tradeoffs</a><br />co-located with EC 2020, Virtual Workshop, July 2020.</li>
-<li><a href="https://sites.google.com/view/wtaf-workshop/">Workshop on Theoretical Aspects of Fairness</a><br />co-located with ICALP 2019, Patras, Greece, July 2019.</li>
-<li><a href="https://www.cs.ox.ac.uk/people/aris.filos-ratsikas/indoorgames2018/">Indoor Games: 1st UK Workshop on Algorithmic Game Theory and Mechanism Design</a><br />Oxford University, March 2018.</li>
+<li><span class="entry-title"><a href="https://jecco2026.gitlab.io/">2nd UK Workshop for Junior Researchers in Economics and Computation</a>.</span><br/>Oxford, UK, July 2026.</li>
+<li><span class="entry-title"><a href="https://sites.google.com/view/fairacac25/">Workshop on Fair Resource Allocation: Concepts, Algorithms and Complexity (FaiRACAC)</a>.</span><br/>co-located with ICALP 2025, Aarhus, Denmark, July 2025.</li>
+<li><span class="entry-title"><a href="https://jecco2025.gitlab.io/index.html">1st UK Workshop for Junior Researchers in Economics and Computation</a>.</span><br/>Edinburgh, UK, June 2025.</li>
+<li><span class="entry-title"><a href="https://wine2024.org/#agt-blockchains-workshop">AGT@Blockchains Workshop</a>.</span><br/>co-located with WINE 2024, Edinburgh, UK, December 2024.</li>
+<li><span class="entry-title"><a href="https://sites.google.com/view/fairdivisionworkshop2024/home">2nd IJCAI Workshop on Computational Fair Division</a>.</span><br/>co-located with IJCAI 2024, Jeju, South Korea, August 2024.</li>
+<li><span class="entry-title"><a href="https://ai-ads.github.io/web2024/">AI Driven Online Advertising: Market Design, Generative AI, and Ethics</a>.</span><br/>co-located with The Web Conference 2024, Singapore, May 2024.</li>
+<li><span class="entry-title"><a href="https://sites.google.com/view/ec-at-ec/home">Equilibrium Computation @EC</a>.</span><br/>co-located with EC 2023, London, UK, July 2023.</li>
+<li><span class="entry-title"><a href="https://ecuk.doc.ic.ac.uk/">Frontiers in Economics and Computation - UK Seminar Series</a></span><br />Virtual Seminar, 2022.</li>
+<li><span class="entry-title"><a href="https://sites.google.com/view/total-search-workshop/">Workshop on Recent Advances on Total Search Problems</a></span><br /> co-located with ICALP 2022, Paris, France, July 2022.</li>
+<li><span class="entry-title"><a href="https://sites.google.com/view/fairacac">Workshop on Fair Resource Allocation: Concepts, Algorithms and Complexity</a></span><br />co-located with EC 2021, Virtual Workshop, July 2021.</li>
+<li><span class="entry-title"><a href="https://sites.google.com/view/diet-workshop/home">Workshop on the Distortion and Information-Efficiency Tradeoffs</a></span><br />co-located with EC 2020, Virtual Workshop, July 2020.</li>
+<li><span class="entry-title"><a href="https://sites.google.com/view/wtaf-workshop/">Workshop on Theoretical Aspects of Fairness</a></span><br />co-located with ICALP 2019, Patras, Greece, July 2019.</li>
+<li><span class="entry-title"><a href="https://www.cs.ox.ac.uk/people/aris.filos-ratsikas/indoorgames2018/">Indoor Games: 1st UK Workshop on Algorithmic Game Theory and Mechanism Design</a></span><br />Oxford University, March 2018.</li>
 </ol>
 </div>
 
-<h3>Journal Editing</h3>
+<h3 aria-level="2">Journal Editing</h3>
 <ol>
 <li><strong>Associate Editor</strong> for ACM Transactions on Economics and Computation (TEAC)</li>
 <li><strong>Guest Editor</strong> for 
@@ -104,14 +108,14 @@ display: none;
 </ol>
 
 
-<h3>Awards</h3>
+<h3 aria-level="2">Awards</h3>
 <ol>
 <li>International Conference on Autonomous Agents and Multiagent Systems (AAMAS) 2022. <a href="https://aamas2022-conference.auckland.ac.nz/awards/best-pc-and-spc-member-award/">Best Senior Program Committee Member. </a></li>
 <li>International Joint Conference on Artificial Intelligence (IJCAI) 2018. <a href="https://www.ijcai-18.org/distinguished-members/"> Outstanding Program Committee member.</a></li>
 <li>AAAI Conference on Artificial Intelligence (AAAI) 2017. <a href="https://aaai.org/about-aaai/aaai-awards/aaai-conference-awards/">Outstanding Program Committee member.</a></li>
 <li>International Joint Conference on Artificial Intelligence (IJCAI) 2016. <a href="https://ijcai-16.org/index.php/welcome/view/program_committee/">Outstanding Program Committee member. </a></li>
 </ol>
-<h3>Senior Program Committee Service</h3>
+<h3 aria-level="2">Senior Program Committee Service</h3>
 <ul>
 <li><strong>Program Committee Chair</strong> for the International Symposium on Algorithmic Game Theory (SAGT), 2023.</li>
 <li><strong>Area Chair</strong> for the ACM Conference on Economics and Computation (EC), 2023.</li>
@@ -122,7 +126,7 @@ display: none;
 <li><strong>Senior Program Committee Member</strong> for the AAAI Conference on Artificial Intelligence (AAAI) 2020.</li>
 </ul>
 
-<h3>Program Committee Member</h3>
+<h3 aria-level="2">Program Committee Member</h3>
 <ul>
 <li>Conference on Neural Information Processing Systems (NeurIPS) 2026.</li>
 <li>Conference on Advances in Financial Technologies (AFT) 2026.</li>
@@ -138,14 +142,14 @@ display: none;
 <li>The Distributed Artificial Intelligence Conference (DAI) 2019.</li>
 <li>International Workshop on Computational Social Choice (COMSOC) 2018.</li>
 </ul>
-<h3>Reviewing</h3>
+<h3 aria-level="2">Reviewing</h3>
 <p><strong> Journals: </strong> SIAM Journal on Computing (SICOMP), Artificial Intelligence (AI), Journal of Artificial Intelligence Research (JAIR), Games and Economic Behavior (GEB), Mathematical Programming B (MathProg), Mathematics of Operations Research (MOR), ACM Transactions on Economics and Computation (TEAC), Autonomous Agents and Multi-Agent Systems (JAAMAS), Theory of Computing Systems (TOCS), Journal of Computer and System Sciences (JCSS), Information and Computation (IC), Algorithmica, and Annals of Mathematics and Artificial Intelligence (AMAI).</p>
 <p><strong> Conferences:</strong> ACM Symposium on the Theory of Computing (STOC), IEEE Symposium on Foundations of Computer Science (FOCS), the ACM-SIAM Symposium on Discrete Algorithms (SODA), the Computational Complexity Conference (CCC), the International Colloquium on Automata, Languages and Programming (ICALP), the Innovations in Theoretical Computer Science Conference (ITCS), the Symposium on Theoretical Aspects of Computer Science (STACS), the European Symposium on Algorithms (ESA), the International Symposium on Mathematical Foundations of Computer Science (MFCS), the ACM Symposium on Parallelism in Algorithms and Architectures, the International Conference on Web and Internet Economics (WINE), the International Symposium on Algorithmic Game Theory (SAGT), and the International Conference on Autonomous Agents and Multi-Agent Systems (AAMAS).</p>
 <!--
-<h3>Long-term Academic Visits</h3>
+<h3 aria-level="2">Long-term Academic Visits</h3>
 <p>September 2014 - December 2014. Department of Computer Science, University of Oxford, Oxford, UK.<br /> Hosted by Elias Koutsoupias.</p>
 <p>April 2014 - July 2014. Insitute of Interdisciplinary Information Science, Tsinghua University, Beijing, China. <br />Hosted by Andrew Chi-Chih Yao.</p>
-<h3>Talks and Seminars</h3>
+<h3 aria-level="2">Talks and Seminars</h3>
 <ul><ol>
 <li>The Distortion of Distributed Metric Social Choice - <a href="http://pages.cs.aueb.gr/othersites/TheoryGroup/comrade/workshop/">New Trends and Beyond Worst-case Analysis on Mechanism Design and Approximation Algorithms</a>, Virtual Seminar, February 2022.</li>
 <li>On the Complexity of Consensus-Halving and Necklace Splitting - <a href="https://www.sci.brooklyn.cuny.edu/~zachos/nycac_2021/">The New York Colloquium on Algorithms and Complexity</a>, Virtual Seminar, December 2021.</li>
@@ -193,6 +197,9 @@ document.querySelectorAll('.collapsible[aria-controls]').forEach(function(toggle
     }
   });
 });
+</script>
+<script>
+(function(){var b=document.querySelector('.mobile-contact-toggle');if(!b)return;b.addEventListener('click',function(){b.setAttribute('aria-expanded',String(b.getAttribute('aria-expanded')!=='true'));});})();
 </script>
 </body>
 
