@@ -1,12 +1,6 @@
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
-<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<!DOCTYPE html>
+<html lang="en">
 <head>
-
-<script type="text/javascript" src="js/prototype.js"></script>
-<script type="text/javascript" src="js/scriptaculous.js%3Fload=effects,builder"></script>
-<script type="text/javascript" src="js/lightbox.js"></script>
-<link rel="stylesheet" href="css/lightbox.css" type="text/css" media="screen" />
-
 
 <meta http-equiv="content-type" content="text/html; charset=utf-8" />
 <meta name="description" content="Aris Filos-Ratsikas" />
@@ -16,34 +10,9 @@
 
 
 <!--link rel="shortcut icon"   HREF="favicon.ico"--> 
-<title>Aris Filos-Ratsikas :: Homepage</title>
+<title>Aris Filos-Ratsikas :: People</title>
 
-<script TYPE="text/javascript">
-<!--
-function popup(mylink, windowname)
-{
-if (! window.focus)return true;
-var href;
-if (typeof(mylink) == 'string')
-   href=mylink;
-else
-   href=mylink.href;
-window.open(href, windowname, 'width=400,height=200,scrollbars=yes');
-return false;
-}
-//-->
-</script>
 
-<script>
-  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
-  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
-  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
-  })(window,document,'script','https://www.google-analytics.com/analytics.js','ga');
-
-  ga('create', 'UA-83242076-1', 'auto');
-  ga('send', 'pageview');
-
-</script>
 <style>
   
     .wrap{max-width:1100px; margin:48px auto; padding:0 20px}
@@ -52,6 +21,9 @@ return false;
     .card:hover{transform:translateY(-6px);box-shadow:0 12px 30px rgba(12,15,20,0.09)}
     .avatar{width:100%;height:0;padding-bottom:100%;position:relative;border-radius:10px;overflow:hidden;background:linear-gradient(135deg,#e9eefc,#f8f9ff)}
     .avatar img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+    .placeholder-avatar{background:#e5e7eb}
+    .placeholder-avatar::before{content:"";position:absolute;left:34%;top:18%;width:32%;height:32%;border-radius:50%;background:#a2aab5}
+    .placeholder-avatar::after{content:"";position:absolute;left:17%;top:55%;width:66%;height:48%;border-radius:50% 50% 0 0;background:#a2aab5}
     .caption{margin-top:10px}
     .name{display:block;font-weight:600}
     .role{display:block;color:#555;font-size:12px;margin:4px 0}
@@ -63,7 +35,6 @@ return false;
 </head>
 
 <body>
-<div id="MathJax_Message" style="display: none;">&nbsp;</div>
 <div id="container">
 <div id="logo">
 <h1><a href="index.html">Aris Filos-Ratsikas</a></h1>
@@ -76,23 +47,23 @@ return false;
 <li><a href="publications.html">Research</a></li>
 <li><a href="academic.html">Experience</a></li>
 <li><a href="education.html">Teaching</a></li>
-<li><a class="current" href="people.html">People</a></li>
+<li><a class="current" aria-current="page" href="people.html">People</a></li>
 </ul>
 </div>
-<div id="desc2"><hr /></div>
-<div id="sidebar"><img style="border: 2px solid #4a4a4a;" src="aris-me.jpeg" alt="" width="100%" height="40%" hspace="0" /> <!--<h2><center>Download full <a href="cv.pdf">CV</a></center></h2>-->
+<div class="desc2"><hr /></div>
+<div id="sidebar"><img style="border: 2px solid #4a4a4a;" src="aris-me.jpeg" alt="Aris Filos-Ratsikas" width="100%" height="40%" hspace="0" /> <!--<h2><center>Download full <a href="cv.pdf">CV</a></center></h2>-->
 <h2>Contact Information</h2>
 <p>Department of Computing, Imperial College London</p>
 <p>Office: E359, ACE Extension Building</p>
 <p>Imperial College Road, London, UK, SW7 2AZ </p>
-<p>E-mail: Aris.Filos-Ratsikas<img title="Quack." src="at.jpg" alt="" />imperial.ac.uk</p>
+<p>E-mail: Aris.Filos-Ratsikas<img title="Quack." src="at.jpg" alt="@" />imperial.ac.uk</p>
 </div>
 <div id="main">
 <h3> PhD Students</h3>
  <section class="grid" id="phdStudents">
         <!-- Example entry: duplicate this block for each person -->
         <figure class="card">
-<a href="https://charalamposkokkalis.github.io/" target="_blank">
+<a href="https://charalamposkokkalis.github.io/" target="_blank" rel="noopener noreferrer">
           <div class="avatar">
             <!-- Replace src with your image path (e.g. images/alice.jpg) -->
             <img src="https://charalamposkokkalis.github.io/images/ec25pic.jpg" alt="Charalampos Kokkalis">
@@ -106,9 +77,7 @@ return false;
         </figure>
 
         <figure class="card">
-          <div class="avatar">
-            <img src="https://media.istockphoto.com/id/2060009001/vector/avatar-user-profile-person-icon-profile-picture-for-social-media-profiles-icons-screensavers.jpg?s=612x612&w=0&k=20&c=onk7rmEoISSvHVlqc-SiBvcUr8ilCm2u9kcw3_Bm_SA=" alt="Placeholder avatar for Kat Molinet">
-          </div>
+          <div class="avatar placeholder-avatar" role="img" aria-label="Placeholder avatar for Kat Molinet"></div>
           <figcaption class="caption">
             <span class="name">Kat Molinet</span>
             <span class="role">University of Edinburgh</span>
@@ -117,7 +86,7 @@ return false;
         </figure>
 
         <figure class="card">
-<a href="https://jakubdargaj.github.io/" target="_blank">
+<a href="https://jakubdargaj.github.io/" target="_blank" rel="noopener noreferrer">
           <div class="avatar">
             <img src="https://jakubdargaj.github.io/assets/img/prof_pic-800.webp" alt="Jakub Dargaj">
           </div>
@@ -147,7 +116,7 @@ return false;
 <section class="grid" id="postdocs">
         <!-- Example entry: duplicate this block for each person -->
         <figure class="card">
-<a href="https://www.latifian.me/" target="_blank">
+<a href="https://www.latifian.me/" target="_blank" rel="noopener noreferrer">
           <div class="avatar">
             <!-- Replace src with your image path (e.g. images/alice.jpg) -->
             <img src="mohamad-latifian.webp" alt="Mohamad Latifian">
@@ -171,7 +140,7 @@ return false;
 <section class="grid" id="formerMembers">
         <!-- Example entry: duplicate this block for each person -->
         <figure class="card">
-<a href="https://gsreedurga.wixsite.com/mysite" target="_blank">
+<a href="https://gsreedurga.wixsite.com/mysite" target="_blank" rel="noopener noreferrer">
           <div class="avatar">
             <!-- Replace src with your image path (e.g. images/alice.jpg) -->
             <img src="https://static.wixstatic.com/media/86ed19_8e02f38455424619be6bce52c517c4a0~mv2.jpg/v1/fill/w_530,h_562,al_c,lg_1,q_80,enc_avif,quality_auto/mypic-temp.jpg" alt="Sreedurga Gogulapati">
@@ -193,9 +162,8 @@ return false;
 
 </div>
 
-<div id="desc2"><hr /></div>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.0/MathJax.js?config=TeX-AMS-MML_HTMLorMML&amp;delayStartupUntil=configured" type="text/javascript"></script>
-<script id="texAllTheThingsPageScript" src="chrome-extension://cbimabofgmfdkicghcadidpemeenbffn/js/pageScript.js" type="text/javascript"></script>
+<div class="desc2"><hr /></div>
+</div>
 </body>
 
 </html>

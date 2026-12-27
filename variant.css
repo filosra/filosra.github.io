@@ -43,13 +43,13 @@ table {}
 
 
 
-#desc2 {background:#4a4a4a; clear:both; color:#fff;  height:2px;  margin:0px 0px 0px 0px; padding:0px 0px 0px 0px; width: 100%;}
-#desc2 p {font-size:1em; line-height:1.3em; padding:0 0 0 0px; width:290px;}
-#desc2 l {font-size:1em; line-height:1.3em; padding:0 0 0 0px; width:690px;}
-#desc2 h2 {color:#fff; padding:10px 10px 0;}
-#desc2 a {border-color:#fff; color:#fff; text-decoration:none;}
-#desc2 a:hover{text-decoration:none; color:#a00}
-#desc2 ul li {list-style:none; margin:0 0 0px 0; padding:0;}
+.desc2 {background:#4a4a4a; clear:both; color:#fff;  height:2px;  margin:0px 0px 0px 0px; padding:0px 0px 0px 0px; width: 100%;}
+.desc2 p {font-size:1em; line-height:1.3em; padding:0 0 0 0px; width:290px;}
+.desc2 l {font-size:1em; line-height:1.3em; padding:0 0 0 0px; width:690px;}
+.desc2 h2 {color:#fff; padding:10px 10px 0;}
+.desc2 a {border-color:#fff; color:#fff; text-decoration:none;}
+.desc2 a:hover{text-decoration:none; color:#a00}
+.desc2 ul li {list-style:none; margin:0 0 0px 0; padding:0;}
 
 
 #main{  font:110%; /*background:#F6F6F6  /*url('images/tuc50.png') no-repeat left top*/; float:left; padding:0% 2% 0% 2%; margin:0 0 0px 0px; width: 73%;height: 800px border-left:2px solid #0860a8;}
