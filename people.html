@@ -54,7 +54,7 @@ return false;
     .avatar img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
     .caption{margin-top:10px}
     .name{display:block;font-weight:600}
-    .role{display:block;color:var(--muted);font-size:13px;margin-top:4px}
+    .role{display:block;color:#555;font-size:12px;margin:4px 0}
     /* Utility: small print */
     .notes{font-size:13px;color:var(--muted);margin-top:18px}
     @media (max-width:420px){.wrap{margin:20px auto}}
@@ -89,49 +89,53 @@ return false;
 </div>
 <div id="main">
 <h3> PhD Students</h3>
- <section class="grid" id="teamGrid">
+ <section class="grid" id="phdStudents">
         <!-- Example entry: duplicate this block for each person -->
         <figure class="card">
 <a href="https://charalamposkokkalis.github.io/" target="_blank">
           <div class="avatar">
             <!-- Replace src with your image path (e.g. images/alice.jpg) -->
-            <img src="https://charalamposkokkalis.github.io/images/ec25pic.jpg" alt="Person 1">
+            <img src="https://charalamposkokkalis.github.io/images/ec25pic.jpg" alt="Charalampos Kokkalis">
           </div>
 </a>
           <figcaption class="caption">
-            <span class="name">Charalampos Kokkalis</span>
-            <span class="topics">Auctions, Computational Complexity</span>
+            <span class="name"><a href="https://charalamposkokkalis.github.io/" target="_blank" rel="noopener noreferrer">Charalampos Kokkalis</a></span>
+            <span class="role">University of Edinburgh</span>
+            <span class="topics">Auction Theory, Equilibrium Computation, Computational Complexity</span>
           </figcaption>
         </figure>
 
         <figure class="card">
           <div class="avatar">
-            <img src="https://media.istockphoto.com/id/2060009001/vector/avatar-user-profile-person-icon-profile-picture-for-social-media-profiles-icons-screensavers.jpg?s=612x612&w=0&k=20&c=onk7rmEoISSvHVlqc-SiBvcUr8ilCm2u9kcw3_Bm_SA=" alt="Person 2">
+            <img src="https://media.istockphoto.com/id/2060009001/vector/avatar-user-profile-person-icon-profile-picture-for-social-media-profiles-icons-screensavers.jpg?s=612x612&w=0&k=20&c=onk7rmEoISSvHVlqc-SiBvcUr8ilCm2u9kcw3_Bm_SA=" alt="Placeholder avatar for Kat Molinet">
           </div>
           <figcaption class="caption">
             <span class="name">Kat Molinet</span>
-            <span class="topics">Theory of Blockchains, Stablecoin Design</span>
+            <span class="role">University of Edinburgh</span>
+            <span class="topics">Blockchain Economics, Stablecoin Design</span>
           </figcaption>
         </figure>
 
         <figure class="card">
 <a href="https://jakubdargaj.github.io/" target="_blank">
           <div class="avatar">
-            <img src="https://jakubdargaj.github.io/assets/img/prof_pic-800.webp" alt="Person 3">
+            <img src="https://jakubdargaj.github.io/assets/img/prof_pic-800.webp" alt="Jakub Dargaj">
           </div>
 </a>
           <figcaption class="caption">
-            <span class="name">Jakub Dargaj</span>
-            <span class="topics">Computational Social Choice, Contract Theory</span>
+            <span class="name"><a href="https://jakubdargaj.github.io/" target="_blank" rel="noopener noreferrer">Jakub Dargaj</a></span>
+            <span class="role">University of Edinburgh</span>
+            <span class="topics">Algorithmic Contract Design, Computational Social Choice</span>
           </figcaption>
         </figure>
 
 <figure class="card">
           <div class="avatar">
-            <img src="files/kalantzis.jpeg" alt="Person 34">
+            <img src="files/kalantzis.jpeg" alt="Georgios Kalantzis">
           </div>
           <figcaption class="caption">
             <span class="name">Georgios Kalantzis</span>
+            <span class="role">University of Edinburgh</span>
             <span class="topics">Distortion, Predictions, Fair Division</span>
           </figcaption>
         </figure>
@@ -140,18 +144,19 @@ return false;
       </section>
 
 <h3> Postdocs</h3>
-<section class="grid" id="teamGrid">
+<section class="grid" id="postdocs">
         <!-- Example entry: duplicate this block for each person -->
         <figure class="card">
 <a href="https://www.latifian.me/" target="_blank">
           <div class="avatar">
             <!-- Replace src with your image path (e.g. images/alice.jpg) -->
-            <img src="https://www.research.ed.ac.uk/files-asset/471798741/ML_photo_for_Pure_profile.jpg/" alt="Person 1">
+            <img src="https://www.research.ed.ac.uk/files-asset/471798741/ML_photo_for_Pure_profile.jpg/" alt="Mohamad Latifian">
           </div>
 </a>
           <figcaption class="caption">
-            <span class="name">Mohamad Latifian</span>
-            <span class="topics">Computational Social Choice, Algorithmic Fairness, Algorithmic Game Theory </span>
+            <span class="name"><a href="https://www.latifian.me/" target="_blank" rel="noopener noreferrer">Mohamad Latifian</a></span>
+            <span class="role">University of Edinburgh</span>
+            <span class="topics">Computational Social Choice, Fair Division, Algorithmic Game Theory</span>
           </figcaption>
         </figure>
 <figure>
@@ -163,19 +168,20 @@ return false;
 </section>
 
 <h3> Former Members</h3>
-<section class="grid" id="teamGrid">
+<section class="grid" id="formerMembers">
         <!-- Example entry: duplicate this block for each person -->
         <figure class="card">
 <a href="https://gsreedurga.wixsite.com/mysite" target="_blank">
           <div class="avatar">
             <!-- Replace src with your image path (e.g. images/alice.jpg) -->
-            <img src="https://static.wixstatic.com/media/86ed19_8e02f38455424619be6bce52c517c4a0~mv2.jpg/v1/fill/w_530,h_562,al_c,lg_1,q_80,enc_avif,quality_auto/mypic-temp.jpg" alt="Person 1">
+            <img src="https://static.wixstatic.com/media/86ed19_8e02f38455424619be6bce52c517c4a0~mv2.jpg/v1/fill/w_530,h_562,al_c,lg_1,q_80,enc_avif,quality_auto/mypic-temp.jpg" alt="Sreedurga Gogulapati">
           </div>
 </a>
           <figcaption class="caption">
-            <span class="name">Sreedurga Gogulapati</span>
+            <span class="name"><a href="https://gsreedurga.wixsite.com/mysite" target="_blank" rel="noopener noreferrer">Sreedurga Gogulapati</a></span>
             <span class="topics">Computational Social Choice, Participatory Budgeting</span><br/>
-<span>Former postdoc, now Assistant Prof. at IIT Hyderabad</span>
+<span class="role">Former DeepMind Academic Fellow, University of Edinburgh</span>
+            <span class="role">Now Assistant Professor, Department of Artificial Intelligence, IIT Hyderabad</span>
           </figcaption>
         </figure>
 <figure>
