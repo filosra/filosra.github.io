@@ -386,3 +386,14 @@ body {background:#e8ebee;} #container {box-shadow:0 0 0 1px rgba(27,41,54,.09);}
 #navitab ul li a:not(.current) {color:#707070;}
 @media (max-width:760px) { #navitab a:not(.current) {color:#46545f;} }
 #main:focus {outline:none;}
+
+/* Academic profile links, just below the shared contact details. */
+#sidebar .sidebar-profiles {display:flex;flex-wrap:wrap;align-items:center;gap:4px 12px;margin:12px 3% 0;padding:9px 0 0;border-top:1px solid #d5dce1;font-size:13px;font-weight:500;line-height:1.45;}
+#sidebar .sidebar-profiles a {width:auto;white-space:nowrap;}
+@media (min-width:761px) and (max-width:1000px) {
+  #sidebar .sidebar-profiles a:first-child {flex-basis:100%;}
+}
+@media (max-width:760px) {
+  #sidebar .sidebar-profiles {grid-column:1 / -1;grid-row:5;margin:5px 0 0;padding:0;gap:2px 15px;}
+  #sidebar .sidebar-profiles a {display:inline-flex;align-items:center;min-height:44px;}
+}
