@@ -45,6 +45,24 @@ return false;
 
 </script>
 
+<style>
+.collapsible:after {
+  content: '\002B';
+  color: black;
+  font-weight: bold;
+  float: right;
+  margin-left: 5px;
+}
+.collapsible.active:after {
+  content: "\2212";
+}
+.content {
+  padding: 0 5px;
+  display: none;
+  overflow: hidden;
+}
+</style>
+
 </head>
 
 <body>
@@ -80,15 +98,29 @@ return false;
 </div>
 <div id="main">
 <h3>About Me</h3>
-I am an Associate Professor in the Department of Computing at Imperial College London. My research lies in the intersection of theoretical computer science and artificial intelligence, with an emphasis on algorithms and computational complexity. In particular, I am interested in problems related to social choice theory, fair division, competitive markets, game theory and mechanism design.<br /> <br /> I obtained my PhD degree from the Computer Science Department of Aarhus University, Denmark in 2015, under the supervision of Peter Bro Miltersen. In the past, I was a Lecturer at the University of Edinburgh and at the University of Liverpool, a postdoctoral researcher at &Eacute;cole polytechnique f&eacute;d&eacute;rale de Lausanne, and a postdoctoral research assistant at the University of Oxford. My MSc advisor was Ioannis Caragiannis. <br /><br /> When I am not working, I like to play the guitar and try to compose music. The results of my attempts can be summarized in four self-recorded and self-produced albums with my amateur <a href="https://www.youtube.com/user/NextToNothingChannel">band.</a> <br /><br />
+I am an Associate Professor in the Department of Computing at Imperial College London. My research lies in the intersection of theoretical computer science and artificial intelligence, with an emphasis on algorithms and computational complexity. In particular, I am interested in problems related to social choice theory, fair division, competitive markets, game theory, mechanism design, blockchain economics and decentralised finance.<br /> <br /> I obtained my PhD degree from the Computer Science Department of Aarhus University, Denmark in 2015, under the supervision of Peter Bro Miltersen. In the past, I was a Lecturer at the University of Edinburgh and at the University of Liverpool, a postdoctoral researcher at &Eacute;cole polytechnique f&eacute;d&eacute;rale de Lausanne, and a postdoctoral research assistant at the University of Oxford. My MSc advisor was Ioannis Caragiannis. <br /><br /> When I am not working, I like to play the guitar and try to compose music. The results of my attempts can be summarized in four self-recorded and self-produced albums with my amateur <a href="https://www.youtube.com/user/NextToNothingChannel">band.</a> <br /><br />
+<p><a href="https://profiles.imperial.ac.uk/aris.filos-ratsikas">Imperial profile</a> | <a href="https://dblp.org/pid/29/10537.html">DBLP</a> | <a href="https://orcid.org/0000-0001-7868-8114">ORCID</a></p>
 <h3>News</h3>
 <ul>
-<li>Moved to Imperial! Excited for the future.</li>
-<li>In September, I will be starting a new post as an Associate Professor at Imperial College London. I am very excited for the future, and very much looking forward to living in London. At the same time, I am also sad to leave the University of Edinburgh, my amazing colleagues, and this fantastic city. I hope I'll get a chance to come back often and visit.</li>
-<li>Some say that the sign that you've made it in academia is a website that hasn't been updated in at least 5 years. I certainly have a long way to go, so I did finally got around to updating my website. The most exciting new feature is the "People" tab, which lists all the amazing people that I have had the pleasure of advising and working with in my group in Edinburgh. Check their websites out for all the great stuff they have been doing!</li>
+<li><strong>Upcoming:</strong> I will serve as General Co-Chair of <a href="https://marble.eai-conferences.org/2027/organizing-committee/">MARBLE 2027</a>.</li>
+<li>December 2026. Our paper <em>Metric Distortion with Graph Objectives</em>, with Mohammad Hossein Ghasemi, Mohamad Latifian and Mohammad Sharify, has been accepted to AAMAS 2027.</li>
+<li>December 2026. Our paper <a href="https://arxiv.org/abs/2605.10371">Approximate Envy-Free Allocations up to any k Goods</a>, with Georgios Kalantzis and Fangxiao Wang, appeared at NeurIPS 2026.</li>
+<li>November 2026. Three papers accepted to AAAI 2027, on <a href="https://arxiv.org/abs/2609.35386">delegated voting</a>, <a href="https://arxiv.org/abs/2602.08714">fair division with limited information</a>, and <a href="https://arxiv.org/abs/2603.09660">participatory budgeting</a>. See the <a href="publications.html">Research</a> page for details.</li>
+<li>September 2026. I joined Imperial College London as an Associate Professor in the Department of Computing. Excited for the future in London, and very grateful for my time at the University of Edinburgh!</li>
+<li>July 2026. I co-organised the <a href="https://jecco2026.gitlab.io/">2nd UK Workshop for Junior Researchers in Economics and Computation (JECCO)</a> in Oxford.</li>
+<li>March 2026. Our paper <a href="https://arxiv.org/abs/2602.15981">A Theoretical Approach to Stablecoin Design via Price Windows: Stability and Reserve Depletion</a>, with Kat Molinet, appeared at Financial Cryptography and Data Security (FC 2026).</li>
+<li>July 2025. I co-organised the <a href="https://sites.google.com/view/fairacac25/">FaiRACAC workshop</a> on fair resource allocation, co-located with ICALP 2025 in Aarhus.</li>
+<li>June 2025. I co-organised the <a href="https://jecco2025.gitlab.io/index.html">1st UK Workshop for Junior Researchers in Economics and Computation (JECCO)</a> in Edinburgh.</li>
+<li>December 2024. I served as General Chair of the <a href="https://wine2024.org/">20th Conference on Web and Internet Economics (WINE 2024)</a> in Edinburgh.</li>
+<li>March 2024. I started my EPSRC New Investigator Award project, <a href="https://www.research.ed.ac.uk/en/projects/algorithms-and-complexity-for-economic-environments-acee/">Algorithms and Complexity for Economic Environments (ACEE)</a>.</li>
+</ul>
+<h3 class="collapsible" style="cursor:pointer" role="button" tabindex="0" aria-expanded="false" aria-controls="news-archive">News Archive</h3>
+<div id="news-archive" class="content">
+<ul>
+<li>Some say that the sign that you've made it in academia is a website that hasn't been updated in at least 5 years. I certainly have a long way to go, so I finally got around to updating my website. The most exciting new feature is the "People" tab, which lists all the amazing people that I have had the pleasure of advising and working with in my group in Edinburgh. Check their websites out for all the great stuff they have been doing!</li>
 <li>23/09/2023. Our paper <a href="https://www.cs.toronto.edu/~nisarg/papers/explainable-distortion.pdf">Explainable and Efficient Randomized Voting Rules</a>, with Soroush Ebadian, Mohamad Latifian, and Nisarg Shah, was accepted for publication at NeurIPS '23.</li>
 <li>08/09/2023. The <a href="https://www.royalholloway.ac.uk/research-and-teaching/departments-and-schools/computer-science/sagt-2023#:~:text=Complexity%20and%20Experiments-,Proceedings,2%20to%20October%202%2C%202023.">SAGT 2023</a> conference which I was co-organising just took place in Royal Holloway University of London. I hope everyone had a good time, I certainly did!</li>
-<li>03/01/2022. 3 papers accepted to AAMAS '23 - check the "Publications" tab for details. Happy new year and see you in London!</li>
+<li>January 2023. 3 papers accepted to AAMAS '23 - check the <a href="publications.html">Research</a> tab for details. Happy new year and see you in London!</li>
 <li>20/12/2022. Our paper <a href="https://arxiv.org/abs/2111.06878?context=cs.GT">FIXP-membership via Convex Optimization: Games, Cakes, and Markets</a>, with Kristoffer Arnsfelt Hansen, Kasper H&oslash;gh and Alexandros Hollender was accepted to the FOCS '21 special issue of the SIAM Journal on Computing.</li>
 <li>14/09/2022. Our paper <a href="https://arxiv.org/abs/2203.01872">Don't Roll the Dice, Ask Twice: The Two-Query Distortion of Matching Problems and Beyond</a>, with Yorgos Amanatidis, Yorgos Birmpas and Alexandros Voudouris was accepted for publication at NeurIPS 2022.</li>
 <li>01/09/2022. Moved to the University of Edinburgh, starting a new post as a Lecturer.</li>
@@ -97,8 +129,8 @@ I am an Associate Professor in the Department of Computing at Imperial College L
 <li>01/12/2021. Our paper <a href="https://arxiv.org/pdf/2105.02712.pdf">Heterogeneous Facility Location with Limited Resources</a>, with Argyrios Deligkas and Alexandros Voudouris was accepted for publication at AAAI '22.</li>
 <li>23/08/2021. Our paper <a href="https://arxiv.org/abs/2111.06878?context=cs.GT">FIXP-membership via Convex Optimization: Games, Cakes, and Markets</a>, with Kristoffer Arnsfelt Hansen, Kasper H&oslash;gh and Alexandros Hollender was accepted for publication at FOCS '21. In this paper we develop a new technique for proving FIXP-membership results via convex optimization, and we manage to simplify and generalize several FIXP-membership results in games, markets and fair division. Interestingly, we also for the first time obtain the FIXP-completeness of exact envy-free cake cutting.</li>
 <li>12/08/2021. It's been almost a year since I posted any news here. Too much has happened since then, so it's hard to list them all. Check the updated list of conference papers to see some of our newest work (including two interesting surveys that you should cite in all of your related papers). I am also improving my conference-to-journal conversion rate, so check the journal publications as well, to see where these conference papers ended up. Finally, make sure to check our recent workshop on fairness organized as part of EC '21.</li>
-<li>02/10/2020. Our paper <a href="https://arxiv.org/pdf/1902.06698.pdf">Stable Fractional Matchings</a>, with Iannis Caragiannis, Panagiotis Kanellopoulos and Rohit Vaish was accepted for publication at Artificial Intellgence.</li>
-<li>30/09/2020. It's been a while, but there are some great news to share. Our paper <a href="https://arxiv.org/pdf/2003.11974.pdf">A Topological Characterization of Modulo-p Arguments and Implications for Necklace Splitting</a>, with Alexandros Hollender, Katerina Sotiraki and Manolis Zampetakis was accepted for publication at SODA '21.</li>
+<li>02/10/2020. Our paper <a href="https://arxiv.org/pdf/1902.06698.pdf">Stable Fractional Matchings</a>, with Iannis Caragiannis, Panagiotis Kanellopoulos and Rohit Vaish was accepted for publication at Artificial Intelligence.</li>
+<li>30/09/2020. It's been a while, but there is some great news to share. Our paper <a href="https://arxiv.org/pdf/2003.11974.pdf">A Topological Characterization of Modulo-p Arguments and Implications for Necklace Splitting</a>, with Alexandros Hollender, Katerina Sotiraki and Manolis Zampetakis was accepted for publication at SODA '21.</li>
 <li>05/05/2020. Our paper <a href="https://arxiv.org/pdf/2002.11437.pdf">Consensus-Halving: Does it Ever Get Easier?</a>, with Alexandros Hollender, Katerina Sotiraki and Manolis Zampetakis was accepted for publication at EC '20.</li>
 <li>21/04/2020. Good news, three papers accepted to IJCAI 2020!</li>
 <li>02/04/2020. It's been a while since I've posted updates here, so here's a list of papers to check out. Together with Alexandros Hollender, Katerina Sotiraki and Manolis Zampetakis, we have recently written two papers that you can find <a href="https://arxiv.org/pdf/2002.11437.pdf"> here </a>and <a href="https://arxiv.org/pdf/2003.11974.pdf">here.</a> If you are interested in Consensus-Halving, Necklace Splitting and the complexity of topological theorems, the classes PPA or PPA-k or generally problems in TFNP, you should check them out! If you don't care about any of these things, you might be interested in fairness and EFX, and then you should check <a href="https://arxiv.org/pdf/2001.09838.pdf">this paper</a>, with Yorgos Amanatidis, Giorgos Birmpas, Alexandros Hollender and Alexandros Voudouris. Finally, if you are interested in ride-sharing and optimisation, how about checking out <a href="https://arxiv.org/pdf/1912.08066.pdf"> this paper</a>, with Panayiotis Danassis, Marija Sakota and Boi Faltings?</li>
@@ -107,7 +139,7 @@ I am an Associate Professor in the Department of Computing at Imperial College L
 <li>30/07/2019. Moved to Liverpool, to start a new position as an Assistant Professor (Lecturer in the UK academic rank system).</li>
 <li>18/07/2019. Check out our new <a href="https://arxiv.org/pdf/1907.08165.pdf">paper</a> (with Georgios Amanatidis, Georgios Birmpas and Alexandros A. Voudouris) on the distortion of mechanisms, when we enhance them with access to a limited number of cardinal queries. Spoiler alert: Only a few queries are enough to obtain really good improvements!</li>
 <li>07/07/2019. Capping off a very busy month in terms of travelling, I will be attending <a href="https://icalp2019.upatras.gr/">ICALP</a> at Patras, Greece, July 8-12. If you are around, please consider coming by our <a href="https://sites.google.com/view/wtaf-workshop/">Workshop on Theoretical Aspects of Fairness</a> which is held on the first day of the conference.</li>
-<li>01/07/2019. Attending the <a href="https://20poa.github.io/">Twenty Years of the Price of Anarchy workshop</a> to be held at Chania, Greece, July 2-5, where I will be giving a talk on our recent work (with Yiannis Giannakopoulos and Philip Lazos), on the &lt;<a href="https://arxiv.org/abs/1809.03454">&gt;trade-offs between the Price of Anarchy and the Price of Stability in Mechanism Design.</a></li>
+<li>01/07/2019. Attending the <a href="https://20poa.github.io/">Twenty Years of the Price of Anarchy workshop</a> to be held at Chania, Greece, July 2-5, where I will be giving a talk on our recent work (with Yiannis Giannakopoulos and Philip Lazos), on the <a href="https://arxiv.org/abs/1809.03454">trade-offs between the Price of Anarchy and the Price of Stability in Mechanism Design.</a></li>
 <li>01/07/2019. Our paper <a href="https://arxiv.org/pdf/1905.01882.pdf"> The Distortion of Distributed Voting</a> (with Evi Micha and Alexandros Voudouris) was accepted for publication at SAGT 2019.</li>
 <li>24/06/2019. Attending the <a href="https://fcrc.acm.org/">FCRC Conference</a> to present our paper <a href="https://arxiv.org/abs/1805.12559">The Complexity of Splitting Necklaces and Bisecting Ham Sandwiches</a> (with Paul Goldberg) at STOC 2019. Also, Rohit Vaish will be presenting our paper <a href="https://arxiv.org/pdf/1902.06698.pdf">Stable Fractional Matchings</a> (with Iannis Caragiannis, Panagiotis Kanellopoulos and Rohit Vaish) at EC 2019.</li>
 <li>10/05/2019. Our paper <a href="https://arxiv.org/pdf/1902.09359.pdf">Anytime Heuristic for Weighted Matching Through Altruism-Inspired Behavior</a> (with Panayiotis Danassis and Boi Faltings) was accepted for publication at IJCAI '19. By the way, if you are attending AAMAS next week, feel free to pass by the <a href="https://ala2019.vub.ac.be/">ALA Workshop</a>, where Panayiotis will be giving a presentation of the paper.</li>
@@ -123,9 +155,10 @@ I am an Associate Professor in the Department of Computing at Imperial College L
 <li>14/06/2018. Our paper <a>Hardness Results of Consensus-Halving </a> (with S&oslash;ren Frederiksen, Paul Goldberg and Jie Zhang) was accepted for publication at MFCS 2018.</li>
 <li>11/06/2018. Paul Tylkin and I have prepared a tutorial on Auctions and Markets, which will be given by Paul at the 20th European Agents and Systems Summer School (EASSS '18). The summer school will take place on June 18-22, in Maastricht, The Netherlands. Check out the schedule <a href="https://project.dke.maastrichtuniversity.nl/easss/?page_id=341"> here.</a></li>
 <li>31/05/2018. In joint work with Paul Goldberg, we have extended our STOC 2018 result on Consensus-Halving to inverse-polynomial precision parameter, which implies that Necklace Splitting and Ham-Sandwich are PPA-Complete. We have uploaded the paper on ArXiv <a href="https://arxiv.org/abs/1805.12559">here.</a></li>
-<li>24/04/2018. Attending the Web Conference (WWW 2018) at Lyon, were our paper <a href="https://arxiv.org/abs/1708.07607">Reinforcement Mechanism Design for e-Commerce</a> (with Qingpeng Cai, Pingzhong Tang and Yiwei Zhang) will be presented.</li>
+<li>24/04/2018. Attending the Web Conference (WWW 2018) in Lyon, where our paper <a href="https://arxiv.org/abs/1708.07607">Reinforcement Mechanism Design for e-Commerce</a> (with Qingpeng Cai, Pingzhong Tang and Yiwei Zhang) will be presented.</li>
 <li>01/04/2018. Joined the <a href="https://lia.epfl.ch/">Artificial Intelligence Lab</a> of EPFL as a post-doc.</li>
 </ul>
+</div>
 </div>
 <div id="desc2"><hr /></div>
 </div>
@@ -144,6 +177,23 @@ I am an Associate Professor in the Department of Computing at Imperial College L
 <script id="texAllTheThingsPageScript" src="chrome-extension://cbimabofgmfdkicghcadidpemeenbffn/js/pageScript.js" type="text/javascript"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.0/MathJax.js?config=TeX-AMS-MML_HTMLorMML&amp;delayStartupUntil=configured" type="text/javascript"></script>
 <script id="texAllTheThingsPageScript" src="chrome-extension://cbimabofgmfdkicghcadidpemeenbffn/js/pageScript.js" type="text/javascript"></script>
+<script>
+var newsToggle = document.querySelector('.collapsible');
+var newsArchive = document.getElementById('news-archive');
+function toggleNewsArchive() {
+  var isOpen = newsToggle.getAttribute('aria-expanded') === 'true';
+  newsToggle.setAttribute('aria-expanded', String(!isOpen));
+  newsToggle.classList.toggle('active', !isOpen);
+  newsArchive.style.display = isOpen ? 'none' : 'block';
+}
+newsToggle.addEventListener('click', toggleNewsArchive);
+newsToggle.addEventListener('keydown', function(event) {
+  if (event.key === 'Enter' || event.key === ' ') {
+    event.preventDefault();
+    toggleNewsArchive();
+  }
+});
+</script>
 </body>
 
 </html>
