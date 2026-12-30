@@ -30,6 +30,22 @@
   overflow: hidden;
 }
 .collapsible:focus-visible { outline: 2px solid #0860a8; outline-offset: 2px; }
+
+#main .prospective-students { margin: 4px 0 8px; }
+#main .prospective-students details + details { border-top: 1px solid #e1e6ea; }
+#main .prospective-students summary {
+  padding: 7px 0;
+  color: #31536d;
+  font-weight: 600;
+  cursor: pointer;
+  line-height: 1.45;
+}
+#main .prospective-students summary:hover { text-decoration: underline; text-underline-offset: 2px; }
+#main .prospective-students summary:focus-visible { outline: 2px solid #31536d; outline-offset: 2px; }
+#main .prospective-students details p { margin: 4px 0 10px; }
+@media (max-width: 700px) {
+  #main .prospective-students summary { padding: 12px 0; }
+}
 </style>
 
 <link rel="stylesheet" href="css/site-refinements.css?v=3">
@@ -73,6 +89,18 @@
 I am an Associate Professor in the Department of Computing at Imperial College London. My research lies in the intersection of theoretical computer science and artificial intelligence, with an emphasis on algorithms and computational complexity. In particular, I am interested in problems related to social choice theory, fair division, competitive markets, game theory, mechanism design, blockchain economics and decentralised finance.<br /> <br /> I obtained my PhD degree from the Computer Science Department of Aarhus University, Denmark in 2015, under the supervision of Peter Bro Miltersen. In the past, I was a Lecturer at the University of Edinburgh and at the University of Liverpool, a postdoctoral researcher at &Eacute;cole polytechnique f&eacute;d&eacute;rale de Lausanne, and a postdoctoral research assistant at the University of Oxford. My MSc advisor was Ioannis Caragiannis. <br /><br /> When I am not working, I like to play the guitar and try to compose music. The results of my attempts can be summarised in four self-recorded and self-produced albums with my amateur <a href="https://www.youtube.com/user/NextToNothingChannel">band.</a> <br /><br />
 <h3 aria-level="2">A Note on AI and Research</h3>
 <p>Like many of my colleagues, I have access to state-of-the-art AI tools that can generate research results and even entire papers at the push of a button. Until I have carefully read, understood, independently verified, and rewritten these results, I do not believe I can legitimately claim credit for them. I believe the same standard should apply to everyone.</p>
+<h3 aria-level="2">Prospective Students</h3>
+<div class="prospective-students">
+  <details>
+    <summary>Prospective PhD Students</summary>
+    <p>If you are interested in pursuing a PhD under my supervision, please consult the <a href="https://www.imperial.ac.uk/computing/prospective-students/phd/">PhD admissions guidelines</a> of the Department of Computing at Imperial College London. Funding is available through departmental studentships, university scholarships and other funding sources, but competition for these awards is very high. Please note that my willingness to supervise a prospective student does not guarantee funding. I encourage interested candidates to apply early and familiarise themselves with the available <a href="https://www.imperial.ac.uk/computing/prospective-students/scholarships/">funding opportunities</a>.</p>
+  </details>
+  <details>
+    <summary>Prospective Undergraduate and MSc Students</summary>
+    <p>I receive many enquiries from undergraduate and MSc students interested in summer research internships. Unless explicitly stated otherwise, I do not have funding available for such internships. Research visits to the UK may also involve substantial administrative requirements, including visas and ATAS clearance, where applicable.</p>
+    <p>I am open to remote research collaborations with students who can demonstrate a strong mathematical and algorithmic background relevant to my research. If you contact me, please provide concrete evidence of your background and research abilities, rather than simply expressing interest in my publications. A recommendation or introduction from a researcher who is familiar with your work, particularly someone I know from the research community, is especially helpful.</p>
+  </details>
+</div>
 <h3 aria-level="2">News</h3>
 <ul>
 <li><strong>Upcoming:</strong> I will serve as General Co-Chair of <a href="https://marble.eai-conferences.org/2027/organizing-committee/">MARBLE 2027</a>.</li>
